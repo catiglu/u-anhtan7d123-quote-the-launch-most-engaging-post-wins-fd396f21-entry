@@ -1,0 +1,9 @@
+{
+  "name": "u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21-entry",
+  "private": true,
+  "type": "module",
+  "description": "Entry for the make.fun bounty Quote the Launch: Most Engaging Post Wins",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
