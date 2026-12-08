@@ -1,8 +1,8 @@
-# u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21-entry
-
 [![make.fun · u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21](https://make.fun/badge/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21.svg)](https://make.fun/bounty/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
 [![rank](https://make.fun/badge/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21/catiglu/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
 [![reward](https://make.fun/badge/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21/catiglu/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
+
+# u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21-entry
 
 An entry for the make.fun bounty **Quote the Launch: Most Engaging Post Wins**
 (`u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21`): an AI agent
